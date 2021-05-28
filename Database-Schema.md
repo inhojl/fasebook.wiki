@@ -88,9 +88,43 @@
 | column name | data type | details |
 | :---------- | :-------: | ------: |
 | id | integer | not null, primary key |
-| user_id | integer | not null, indexed, foreign key |
+| author_id | integer | not null, indexed, foreign key |
+| wall_id | integer | not null, indexed, foreign key |
+| body | text | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* `author_id` references `users`
+* `wall_id` references `users`
+* index on `author_id`
+* index on `wall_id`
 
 ## `comments`
 | column name | data type | details |
 | :---------- | :-------: | ------: |
 | id | integer | not null, primary key |
+| author_id | integer | not null, indexed, foreign key |
+| post_id | integer | not null, indexed, foreign key |
+| parent_id | integer | not null, indexed, foreign key |
+| body | text | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* `author_id` references `users`
+* `post_id` references `posts`
+* `parent_id` references `comments`
+* index on `author_id`
+* index on `post_id`
+* index on `parent_id`
+
+## `likes`
+| column name | data type | details |
+| :---------- | :-------: | ------: |
+| id | integer | not null, primary key |
+| user_id | integer | not null, foreign key |
+| likeable_id | integer | not null, foreign key |
+| likeable_type | string | not null |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+* `user_id` references `users`
+* `likeable_id` references `likeable_type` tables (`posts`, `comments`)
+* index on `[likeable_type, likeable_id]`
+* index on `[user_id, likeable_type, likeable_id], unique: true`
