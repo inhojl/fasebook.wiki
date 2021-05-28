@@ -34,5 +34,5 @@ Fasebook is a social network app clone of Facebook which allows users to customi
 ### 11. Messaging
 * Users can message each other in real-time
 ### 12. Pictures/albums
-* Users can upload pictures
+* Users can upload pictures on their profile, cover photo, and posts
 * Users can create albums
