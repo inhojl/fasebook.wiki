@@ -1,6 +1,5 @@
 # MVP List
 
-***
 Fasebook is a social network app clone of Facebook which allows users to customize their profile, connect with friends, share posts, message each other, and much more.
 
 ### 1. Hosting on Heroku
