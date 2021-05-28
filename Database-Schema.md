@@ -76,3 +76,21 @@
 * `receiver_id` references `users`
 * `friend_request_status_id` references `friend_request_statuses`
 * index on `[requester_id, receiver_id], unique: true`
+
+## `friend_request_statuses`
+| column name | data type | details |
+| :---------- | :-------: | ------: |
+| id | integer | not null, primary key |
+| value | integer | not null, indexed, unique |
+* index on `value, unique: true`
+
+## `posts`
+| column name | data type | details |
+| :---------- | :-------: | ------: |
+| id | integer | not null, primary key |
+| user_id | integer | not null, indexed, foreign key |
+
+## `comments`
+| column name | data type | details |
+| :---------- | :-------: | ------: |
+| id | integer | not null, primary key |
