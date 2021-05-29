@@ -1,17 +1,68 @@
 # Sample State
 
-
+```
 entities: {
   users: {
-    
+    1: {
+      id: 1,
+      email: 'batman@gotham.com',
+      firstName: 'Bruce',
+      lastName: 'Wayne',
+      birthdate: '12/9/1980',
+      currentCity: 'Gotham',
+      hometown: 'Gotham',
+      relationshipStatusId: 1,
+      genderId: 1,
+      friendIds: [2]
     },
-    posts: {
-
+    2: {
+      id: 2,
+      email: 'superman@krypton.com',
+      firstName: 'Clark',
+      lastName: 'Kent,
+      birthdate: '10/9/1500',
+      currentCity: 'Earth',
+      hometown: 'Krypton',
+      relationshipStatusId: 2,
+      genderId: 1,
+      friendIds: [1]
     },
-    comments: {
-
+  },
+  posts: {
+    12: {
+      id: 12,
+      authorId: 1,
+      wallId: 2,
+      body: 'Let's go Superman',
+      commentIds: [3,4]
+    },
+    75: {
+      id: 12,
+      authorId: 2,
+      wallId: 1,
+      body: 'Nananananananana Batman',
+      commentIds: [1]
     }
-}
+  },
+  comments: {
+    75: {
+      id: 12,
+      authorId: 2,
+      wallId: 1,
+      body: 'Nananananananana Batman',
+      commentIds: [1]
+    }
+  },
+  likes: {
 
+  },
+  relationshipStatuses: {
+
+  },
+  genders: {
+
+  },  
+}
+```
 
 
