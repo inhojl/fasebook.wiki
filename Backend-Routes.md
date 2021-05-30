@@ -14,13 +14,8 @@
 * `POST /api/session` - logs in a user
 * `DELETE /api/session` - logs out a user
 
-### `friend_requests`
-* `GET /api/users/:id/friend_requests` - gets all of user's incoming and outgoing friendships
-* `POST /api/friend_requests` - sends a new friend request
-* `DELETE /api/friend_requests` - deletes an existing friend request
-
 ### `friendships`
-* `POST /api/friendships` - establishes friendship
+* `POST /api/friendships` - establishes friendship with a friendship status (`FRIENDS`, `SENT_PENDING`, `RECEIVED_PENDING`, etc.)
 * `DELETE /api/friendships` - delete friendship
 
 ### `friends`
