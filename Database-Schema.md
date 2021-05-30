@@ -56,6 +56,7 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null, indexed, foreign key |
 | friend_id | integer | not null, indexed, foreign key |
+| friendship_status_id | integer | not null, indexed, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 * `user_id` references `users`
@@ -63,21 +64,7 @@
 * index on `user_id`
 * index on `friend_id`
 
-## `friend_requests`
-| column name | data type | details |
-| :---------- | :-------: | ------: |
-| id | integer | not null, primary key |
-| requester_id | integer | not null, indexed, foreign key |
-| receiver_id | integer | not null, indexed, foreign key |
-| friend_request_status_id | integer | not null, indexed, foreign key |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-* `requester_id` references `users`
-* `receiver_id` references `users`
-* `friend_request_status_id` references `friend_request_statuses`
-* index on `[requester_id, receiver_id], unique: true`
-
-## `friend_request_statuses`
+## `friendship_statuses`
 | column name | data type | details |
 | :---------- | :-------: | ------: |
 | id | integer | not null, primary key |
