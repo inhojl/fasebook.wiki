@@ -15,7 +15,7 @@
 * `DELETE /api/session` - logs out a user
 
 ### `friendships`
-* `POST /api/friendships` - establishes friendship with a friendship status (`FRIENDS`, `SENT_PENDING`, `RECEIVED_PENDING`, etc.)
+* `POST /api/friendships` - establishes friendship with a friendship status (e.g. `FRIENDS`, `SENT_PENDING`, `RECEIVED_PENDING`)
 * `DELETE /api/friendships` - delete friendship
 
 ### `friends`
