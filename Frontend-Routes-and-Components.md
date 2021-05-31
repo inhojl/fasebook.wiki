@@ -1,0 +1,44 @@
+
+* `/`
+  * `SplashPage`
+    * `SessionForm`
+  * `NewsfeedPage`
+    * `PostForm`
+    * `PostIndex`
+      * `PostIndexItem`
+        * `CommentIndex`
+          * `CommentIndexItem`
+    * `SidebarMenu`
+      * `SidebarMenuItem`
+    * `AdMenu`
+      * `AdMenuItem`
+  * `Navbar`
+    * `NavbarLogo`
+    * `NavbarSearch`
+    * `NavbarTabMenu`
+    * `NavbarUserMenu`
+* `/:userId`
+  * `ProfilePage`
+    * `ProfileHeader`
+    * `ProfileTabMenu`
+    * `PostsSection`
+      * `ProfileIntro`
+      * `ProfilePhotos`
+      * `ProfileFriends`
+      * `PostForm`
+      * `PostIndex`
+* `/:userId/about`
+  * `ProfilePage`
+    * `ProfileHeader`
+    * `ProfileTabMenu`
+    * `AboutSection`
+      * `AboutMenu`
+      * `AboutDetail`
+* `/:userId/friends`
+  * `ProfilePage`
+    * `ProfileHeader`
+    * `ProfileTabMenu`
+    * `FriendsSection`
+      * `FriendsNavbar`
+      * `FriendsIndex`
+    
