@@ -101,7 +101,7 @@
         parent_id: null
       },
       {
-        id: 4:
+        id: 4,
         label: 'Transgender',
         parent_id: 3
       }
